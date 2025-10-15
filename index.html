@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CD Music Hub — Luxury Music Promotion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="logo.svg" alt="CD Music Hub logo" class="logo">
+    </div>
+    <nav class="nav">
+      <a href="#latest">Latest</a>
+      <a href="#featured">Featured</a>
+      <a href="#about">About</a>
+      <a href="results.html" class="cta">Listen Now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Discover. Stream. Promote.</h1>
+      <p class="lead">CD Music Hub brings a curated selection of premium tracks. Upload an MP3 to /songs and it appears automatically.</p>
+      <div class="hero-actions">
+        <a href="index.html#latest" class="btn">Explore Latest</a>
+        <a href="vote.html" class="btn ghost">Submit Track</a>
+      </div>
+    </div>
+    <div class="hero-wave" aria-hidden="true"></div>
+  </section>
+
+  <main class="container">
+    <section id="latest" class="section">
+      <h2>Latest Uploads</h2>
+      <div id="trackGrid" class="grid"></div>
+    </section>
+
+    <section id="featured" class="section">
+      <h2>Featured</h2>
+      <div class="featured-card">
+        <div class="cover" id="featuredCover"></div>
+        <div class="meta">
+          <h3 id="featuredTitle">No tracks yet</h3>
+          <p id="featuredArtist">Upload MP3s to the /songs folder to showcase them automatically.</p>
+          <div class="player" id="miniPlayer">
+            <button id="playPause" class="play">►</button>
+            <div class="progress-wrap"><input type="range" id="seek" value="0" min="0" max="100"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <h2>About CD Music Hub</h2>
+      <p>CD Music Hub is a professional music promotion platform for artists and labels. Add MP3 files to the <code>/songs</code> folder and they will appear on the site automatically.</p>
+      <p>For an integrated, global voting & analytics system, we can connect a backend later (Firebase / Supabase / Render).</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© CD Music Hub</div>
+    <div class="muted">Built for artists who mean business.</div>
+  </footer>
+
+  <div id="player" class="fixed-player">
+    <div class="player-left">
+      <div id="currentCover" class="mini-cover"></div>
+      <div class="mini-meta">
+        <div id="currentTitle">No track</div>
+        <div id="currentArtist" class="muted">—</div>
+      </div>
+    </div>
+    <div class="player-controls">
+      <button id="prevBtn">⟨</button>
+      <button id="playBtn">►</button>
+      <button id="nextBtn">⟩</button>
+      <input id="progress" type="range" min="0" max="100" value="0">
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
